@@ -456,10 +456,18 @@ ntm --version
                 <strong className="text-foreground">Gemini</strong>, and{" "}
                 <strong className="text-foreground">Antigravity</strong> panes orchestrated by{" "}
                 <strong className="text-foreground">NTM (Named Tmux Manager)</strong>. Distributed
-                via <code className="px-1.5 py-0.5 rounded bg-muted font-mono text-xs">jeffreys-skills.md</code>{" "}
-                (<code className="px-1.5 py-0.5 rounded bg-muted font-mono text-xs">jsm</code>),
-                this skill turns a multi-agent terminal cockpit into a disciplined machine for
-                deleting hypothesis space cheaply.
+                via{" "}
+                <a
+                  href="https://jeffreys-skills.md/skills/brennerbot-with-ntm"
+                  target="_blank"
+                  rel="noopener"
+                  className="font-medium text-primary hover:underline"
+                >
+                  jeffreys-skills.md
+                </a>{" "}
+                (<code className="px-1.5 py-0.5 rounded bg-muted font-mono text-xs">jsm</code>, a
+                paid subscription), this skill turns a multi-agent terminal cockpit into a
+                disciplined machine for deleting hypothesis space cheaply.
               </p>
             </div>
 

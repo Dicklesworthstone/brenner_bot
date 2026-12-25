@@ -216,9 +216,9 @@ export default function RootLayout({
                           ntm (Named Tmux Manager)
                         </a>
                         <a
-                          href="https://github.com/Dicklesworthstone/jeffreys-skills.md"
+                          href="https://jeffreys-skills.md"
                           target="_blank"
-                          rel="noopener noreferrer"
+                          rel="noopener"
                           className="text-muted-foreground hover:text-foreground transition-colors link-underline"
                         >
                           jeffreys-skills.md

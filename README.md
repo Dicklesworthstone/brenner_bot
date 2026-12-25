@@ -250,7 +250,7 @@ After installation, here's the minimal workflow to run a Brenner session:
 
 ## The `/brennerbot-with-ntm` Skill & Modern `ntm` Control Plane
 
-The fastest way to run BrennerBot workflows inside **Claude Code**, **Codex CLI**, or **Gemini CLI** is via the **`/brennerbot-with-ntm`** skill, distributed through **[`jeffreys-skills.md` (`jsm`)](https://github.com/Dicklesworthstone/jeffreys-skills.md)** and orchestrated by **[`ntm` (Named Tmux Manager)](https://github.com/Dicklesworthstone/ntm)**.
+The fastest way to run BrennerBot workflows inside **Claude Code**, **Codex CLI**, or **Gemini CLI** is via the **[`/brennerbot-with-ntm`](https://jeffreys-skills.md/skills/brennerbot-with-ntm?utm_source=github&utm_campaign=brenner_bot)** skill, distributed through **[`jeffreys-skills.md` (`jsm`)](https://jeffreys-skills.md/?utm_source=github&utm_campaign=brenner_bot)** (a paid subscription; BrennerBot itself works without it) and orchestrated by **[`ntm` (Named Tmux Manager)](https://github.com/Dicklesworthstone/ntm)**.
 
 ### 1. Install `ntm` and `/brennerbot-with-ntm` via `jsm`
 
@@ -258,8 +258,9 @@ The fastest way to run BrennerBot workflows inside **Claude Code**, **Codex CLI*
 # Install ntm (Named Tmux Manager — Go multi-agent control plane)
 curl -fsSL https://raw.githubusercontent.com/Dicklesworthstone/ntm/main/install.sh | bash
 
-# Install jeffreys-skills.md CLI (jsm) and the /brennerbot-with-ntm skill
-curl -fsSL https://raw.githubusercontent.com/Dicklesworthstone/jeffreys-skills.md/main/install.sh | bash
+# Install the jeffreys-skills.md CLI (jsm), sign in with your subscription, then install the skill
+curl -fsSL https://jeffreys-skills.md/install.sh | bash
+jsm login
 jsm install brennerbot-with-ntm
 ```
 

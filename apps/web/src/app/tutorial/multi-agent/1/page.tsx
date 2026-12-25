@@ -163,8 +163,9 @@ go install github.com/Dicklesworthstone/ntm/cmd/ntm@latest`}
               <code className="font-mono text-primary">jeffreys-skills.md (jsm)</code>:
             </p>
             <TutorialCodeBlock
-              code={`# Install the jsm skill manager
-curl -fsSL https://raw.githubusercontent.com/Dicklesworthstone/jeffreys-skills.md/main/install.sh | bash
+              code={`# Install the jsm skill manager and sign in with your subscription
+curl -fsSL https://jeffreys-skills.md/install.sh | bash
+jsm login
 
 # Install the /brennerbot-with-ntm skill into Claude Code & Codex CLI
 jsm install brennerbot-with-ntm`}
@@ -173,7 +174,17 @@ jsm install brennerbot-with-ntm`}
             />
             <p className="text-xs text-muted-foreground">
               This equips your orchestrator agent with the 10-phase Brenner Loop, 15+1 cognitive
-              operators, 6 execution modes, and 6 ready-to-run NTM YAML pipelines.
+              operators, 6 execution modes, and 6 ready-to-run NTM YAML pipelines. The skill needs a
+              paid subscription;{" "}
+              <a
+                href="https://jeffreys-skills.md/skills/brennerbot-with-ntm"
+                target="_blank"
+                rel="noopener"
+                className="text-primary hover:underline"
+              >
+                see what it contains
+              </a>
+              . Without it, use Option A when you launch the session in step 5.
             </p>
           </div>
 

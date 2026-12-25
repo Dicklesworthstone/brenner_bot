@@ -254,9 +254,16 @@ export default function MultiAgentPage() {
           </h2>
           <p className="text-sm text-muted-foreground leading-relaxed">
             Instead of manually typing pane commands, you can install the{" "}
-            <strong className="text-foreground">/brennerbot-with-ntm</strong> skill via{" "}
-            <strong className="text-foreground">jeffreys-skills.md (jsm)</strong>. It teaches your
-            orchestrator agent the mandatory 10-phase Brenner Loop, 15+1 cognitive operators, 6
+            <a
+              href="https://jeffreys-skills.md/skills/brennerbot-with-ntm"
+              target="_blank"
+              rel="noopener"
+              className="font-semibold text-primary hover:underline"
+            >
+              /brennerbot-with-ntm
+            </a>{" "}
+            skill via <strong className="text-foreground">jeffreys-skills.md (jsm)</strong>, a paid
+            subscription. It teaches your orchestrator agent the mandatory 10-phase Brenner Loop, 15+1 cognitive operators, 6
             execution modes, and 6 declarative <code className="font-mono text-foreground">ntm</code>{" "}
             YAML pipelines (<code className="font-mono text-foreground">brenner-Standard.yaml</code>,{" "}
             <code className="font-mono text-foreground">brenner-Quick.yaml</code>,{" "}
@@ -270,7 +277,8 @@ export default function MultiAgentPage() {
 curl -fsSL https://raw.githubusercontent.com/Dicklesworthstone/ntm/main/install.sh | bash
 
 # 2. Install jeffreys-skills.md CLI (jsm) + /brennerbot-with-ntm
-curl -fsSL https://raw.githubusercontent.com/Dicklesworthstone/jeffreys-skills.md/main/install.sh | bash
+curl -fsSL https://jeffreys-skills.md/install.sh | bash
+jsm login
 jsm install brennerbot-with-ntm
 
 # 3. Spawn multi-agent session & run the Standard 10-phase pipeline
